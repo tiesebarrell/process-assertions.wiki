@@ -18,4 +18,5 @@ These are the planned tasks/features for upcoming releases.
 ### Unscheduled
 * Account for process or task suspension [[#3](https://github.com/tiesebarrell/activiti-process-assertions/issues/3)]
 * Reduce dependency on JUnit [[#5](https://github.com/tiesebarrell/activiti-process-assertions/issues/5)]
+* Consider Hamcrest matchers and multiple errors per case: http://www.slideshare.net/wakaleo/junit-kung-fu-getting-more-out-of-your-unit-tests. Start with internal use then expose externally
 
