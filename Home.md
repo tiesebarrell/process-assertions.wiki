@@ -3,7 +3,7 @@ Welcome to the activiti-process-assertions wiki!
 ## Release plan
 These are the planned tasks/features for upcoming releases.
 
-### 0.4.0
+### 0.4.0 (next release)
 * Add configuration: Support for Locale setting [[#7](https://github.com/tiesebarrell/activiti-process-assertions/issues/7)], Support for EngineServices [[#6](https://github.com/tiesebarrell/activiti-process-assertions/issues/6)], Update documentation
 * Preparation for release to Central
 
