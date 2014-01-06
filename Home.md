@@ -4,16 +4,11 @@ Welcome to the activiti-process-assertions wiki!
 These are the planned tasks/features for upcoming releases.
 
 ### 0.4.0
-* Add configuration 
-** Support for Locale setting (https://github.com/tiesebarrell/activiti-process-assertions/issues/7)
-** Support for EngineServices (https://github.com/tiesebarrell/activiti-process-assertions/issues/6)
-** Update documentation
+* Add configuration: Support for Locale setting [[#7](https://github.com/tiesebarrell/activiti-process-assertions/issues/7)], Support for EngineServices [[#6](https://github.com/tiesebarrell/activiti-process-assertions/issues/6)], Update documentation
 * Preparation for release to Central
 
 ### 0.5.0
-* New assertions:
-** assertHistoricProcessVariableLatestValueEquals
-** TBD
+* New assertion: assertHistoricProcessVariableLatestValueEquals [[#9](https://github.com/tiesebarrell/activiti-process-assertions/issues/9)]
 * Code quality configuration and walkthrough
 * Release to Central
 
@@ -21,6 +16,6 @@ These are the planned tasks/features for upcoming releases.
 * Configure release build
 
 ### Unscheduled
-* Account for process or task suspension https://github.com/tiesebarrell/activiti-process-assertions/issues/3
-* Reduce dependency on JUnit https://github.com/tiesebarrell/activiti-process-assertions/issues/5
+* Account for process or task suspension [[#3](https://github.com/tiesebarrell/activiti-process-assertions/issues/3)]
+* Reduce dependency on JUnit [[#5](https://github.com/tiesebarrell/activiti-process-assertions/issues/5)]
 
