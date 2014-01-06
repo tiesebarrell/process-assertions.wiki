@@ -8,7 +8,7 @@ These are the planned tasks/features for upcoming releases.
 * Preparation for release to Central
 
 ### 0.5.0
-* New assertion: assertHistoricProcessVariableLatestValueEquals [[#9](https://github.com/tiesebarrell/activiti-process-assertions/issues/9)]
+* New assertion: assertHistoricProcessVariableLatestValueEquals [[#8](https://github.com/tiesebarrell/activiti-process-assertions/issues/8)]
 * Code quality configuration and walkthrough
 * Release to Central
 
