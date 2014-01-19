@@ -9,9 +9,8 @@ These are the planned tasks/features for upcoming releases.
 
 ### 0.5.0
 * New assertion: assertHistoricProcessVariableLatestValueEquals [[#8](https://github.com/tiesebarrell/activiti-process-assertions/issues/8)]
-* Solve issue with NPE in ProcessAssert.getConfiguration() [[#10](https://github.com/tiesebarrell/activiti-process-assertions/issues/10)]
+* Solve issue with NPE in ProcessAssert.getConfiguration() [[#10](https://github.com/tiesebarrell/activiti-process-assertions/issues/10)]. Adjust documentation that ProcessAssertConfiguration is no longer required, only if the EngineServices cannot be automatically detected.
 * Code quality configuration and walkthrough
-* Release to Central
 
 ### 0.6.0
 * Configure release build
