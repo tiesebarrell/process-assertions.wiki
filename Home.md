@@ -1,4 +1,4 @@
-Welcome to the activiti-process-assertions wiki!
+Welcome to the Process Assertions wiki!
 
 ## Release plan
 These are the planned tasks/features for upcoming releases.
