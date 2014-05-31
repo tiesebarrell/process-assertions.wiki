@@ -6,6 +6,8 @@ These are the planned tasks/features for upcoming releases.
 ### 0.6.0 (next release)
 * 2 new assertions from list, TBD
  * assertExecutionInActivityId (for async servicetasks, "an" execution, not exclusive)
+ * assertTaskUncompletedAndAssignedToUser
+ * assertTaskUncompletedAndUnassigned
 * (internal) Use Hamcrest matchers and multiple errors per case: http://www.slideshare.net/wakaleo/junit-kung-fu-getting-more-out-of-your-unit-tests. Start with internal use then expose externally
 * (internal) Configure release build
 
