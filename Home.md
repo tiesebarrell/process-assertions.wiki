@@ -3,19 +3,12 @@ Welcome to the Process Assertions wiki!
 ## Release plan
 These are the planned tasks/features for upcoming releases.
 
+### 0.6.0 (next release)
+* 2 new assertions from list, TBD
+* (internal) Use Hamcrest matchers and multiple errors per case: http://www.slideshare.net/wakaleo/junit-kung-fu-getting-more-out-of-your-unit-tests. Start with internal use then expose externally
+* (internal) Configure release build
 
-### 0.5.0 (next release)
-* New assertion: assertHistoricProcessVariableLatestValueEquals [[#8](https://github.com/tiesebarrell/process-assertions/issues/8)]
-* Solve issue with NPE in ProcessAssert.getConfiguration() [[#10](https://github.com/tiesebarrell/process-assertions/issues/10)]. Adjust documentation that ProcessAssertConfiguration is no longer required, only if the EngineServices cannot be automatically detected.
-* Code quality configuration and walkthrough
-* Add missing Javadoc to several classes, a.o. LogMessages
-* Move internal classes to internal package
-
-### 0.6.0
-* Configure release build
 
 ### Unscheduled
 * Account for process or task suspension [[#3](https://github.com/tiesebarrell/process-assertions/issues/3)]
 * Reduce dependency on JUnit [[#5](https://github.com/tiesebarrell/process-assertions/issues/5)]
-* Consider Hamcrest matchers and multiple errors per case: http://www.slideshare.net/wakaleo/junit-kung-fu-getting-more-out-of-your-unit-tests. Start with internal use then expose externally
-
