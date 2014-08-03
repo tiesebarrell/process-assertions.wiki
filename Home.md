@@ -8,12 +8,15 @@ These are the planned tasks/features for upcoming releases.
  * assertExecutionInActivityId (for async servicetasks, "an" execution, not exclusive)
  * assertTaskUncompletedAndAssignedToUser
  * assertTaskUncompletedAndUnassigned
-* (internal) Use Hamcrest matchers and multiple errors per case: http://www.slideshare.net/wakaleo/junit-kung-fu-getting-more-out-of-your-unit-tests. Start with internal use then expose externally
-* (internal) Configure release build
+* (internal) Use Hamcrest matchers
+ * Switch to Hamcrest matchers in internal assertions [[#12](https://github.com/tiesebarrell/process-assertions/issues/12)]
+* (internal) Reduce external library dependencies [[#11](https://github.com/tiesebarrell/process-assertions/issues/11)]
 
 ### 0.7.0
 * Reduce dependency on JUnit [[#5](https://github.com/tiesebarrell/process-assertions/issues/5)]
-
+* (internal) Use Hamcrest matchers
+ * Use custom Hamcrest matchers: [[#13](https://github.com/tiesebarrell/process-assertions/issues/13)]
+ * Multiple errors per assertion: [[#14](https://github.com/tiesebarrell/process-assertions/issues/14)]
 
 ### Unscheduled
 * Account for process or task suspension [[#3](https://github.com/tiesebarrell/process-assertions/issues/3)]
