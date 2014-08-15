@@ -4,10 +4,10 @@ Welcome to the Process Assertions wiki!
 These are the planned tasks/features for upcoming releases.
 
 ### 0.6.0 (next release)
-* 2 new assertions from list, TBD
- * assertExecutionInActivityId (for async servicetasks, "an" execution, not exclusive)
- * assertTaskUncompletedAndAssignedToUser
- * assertTaskUncompletedAndUnassigned
+* New assertions
+ * assertExecutionInActivityId (for async servicetasks, "an" execution, not exclusive) [[#15](https://github.com/tiesebarrell/process-assertions/issues/15)]
+ * assertTaskUncompletedAndAssignedToUser [[#16](https://github.com/tiesebarrell/process-assertions/issues/16)]
+ * assertTaskUncompletedAndUnassigned [[#17](https://github.com/tiesebarrell/process-assertions/issues/17)]
 * (internal) Use Hamcrest matchers
  * Switch to Hamcrest matchers in internal assertions [[#12](https://github.com/tiesebarrell/process-assertions/issues/12)]
 * (internal) Reduce external library dependencies [[#11](https://github.com/tiesebarrell/process-assertions/issues/11)]
