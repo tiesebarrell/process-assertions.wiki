@@ -37,8 +37,8 @@ If you want to, you can create an issue in the project and assign it to yourself
 If you're adding a new translation, you will need to create the properties files for that language first. Otherwise, you just edit the existing ones in the locations below. To create new files, the easiest way is to make a copy of the default English ones. Below are the locations where the files are found.
 
 * process-assertions-api/src/main/resources/org/toxos/processassertions/messages/
-* activiti/activiti-sources/src/main/resources/org/toxos/processassertions/activiti/messages/LogMessages.properties
-* flowable/flowable-sources/src/main/resources/org/toxos/processassertions/flowable/messages/LogMessages.properties
+* activiti/activiti-i18n/src/main/resources/org/toxos/processassertions/activiti/messages/
+* flowable/flowable-i18n/src/main/resources/org/toxos/processassertions/flowable/messages/
 
 The default English message files are the ones without any `xx_yy` ("locale") suffix, for instance `LogMessages.properties`. Create or edit the file for your own translation and make sure it has a logical suffix. The first part is for the language and the second is for the country variant you're submitting. There is a lot of information online on the default values for these locales that follow the [ISO-639][iso-639] standard.
 
@@ -66,7 +66,7 @@ Near the end of the build, you will see the messages being logged as the tests a
 If there are updates to Process Assertions, new messages may be introduced. By default, the English messages will be copied to your files so you know which are the new ones. Make sure to leave contact details so you can be notified of new additions or changes.
 
 ## How do I get help?
-If you need help adding or editing you translation, you can use either a tagged tweet to ToxosOrg or tag @tiesebarrell in a comment or GitHub issue.
+If you need help adding or editing you translation, you can use either a tagged tweet to ToxosOrg or tag @tiesebarrell in a comment or GitHub issue. If you're having trouble figuring out when certain messages are logged or what they mean exactly, just reach out.
 
 ## Will you credit me?
 Of course you will be credited if you want to. Credits for the translations are added to the project's README file and the guides. By default, your GitHub handle is listed. If you would like your full name, and/or Twitter handle added that is fine.
