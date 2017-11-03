@@ -12,9 +12,9 @@ These are the planned tasks/features for upcoming releases.
  * Explore possibility for custom Hamcrest matchers: [[#13](https://github.com/tiesebarrell/process-assertions/issues/13)]
  * Multiple errors per assertion: [[#14](https://github.com/tiesebarrell/process-assertions/issues/14)]
 * Add test case for process in activity while in an event gateway [[#25](https://github.com/tiesebarrell/process-assertions/issues/25)]
+* Some website issues [[#26](https://github.com/tiesebarrell/process-assertions/issues/26)] and [[#28](https://github.com/tiesebarrell/process-assertions/issues/28)]
 
 ### Future releases
 * Account for process or task suspension [[#3](https://github.com/tiesebarrell/process-assertions/issues/3)]
 * assertProcessInstanceHasTriggeredErrorBoundaryEvent
 * assertProcessInstanceHasTriggeredErrorBoundaryEvent
-
