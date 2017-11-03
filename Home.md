@@ -7,7 +7,7 @@ These are the planned tasks/features for upcoming releases.
 * ~~Review current assertion addition plan and schedule at least 2 or 3 new ones~~
 * Remove flowable-6_2_0 branch
 * Cleanup from previous release
-* Create issues for planned items
+* Create issues for planned items and schedule for milestone
 * (internal) Use Hamcrest matchers
  * Explore possibility for custom Hamcrest matchers: [[#13](https://github.com/tiesebarrell/process-assertions/issues/13)]
  * Multiple errors per assertion: [[#14](https://github.com/tiesebarrell/process-assertions/issues/14)]
